@@ -1,0 +1,21 @@
+SudoPlayer Neo — Freeware License
+Copyright (c) 2026 SudoPlayer Neo. All rights reserved.
+
+1. Grant of License
+SudoPlayer Neo is provided free of charge for personal and non-commercial use.
+You may download, install, and use the software on Windows systems without fee.
+
+2. Restrictions
+You may not sell, repackage with adware/malware, or redistribute modified
+binaries under the name "SudoPlayer Neo" without prior written permission.
+
+3. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+4. Third-Party Components
+This software distributes unmodified binaries of libmpv (https://mpv.io),
+licensed under the GNU Lesser General Public License (LGPL v2.1+) / GNU GPL.
+Corresponding source code and license terms for mpv / libmpv are available at:
+https://github.com/mpv-player/mpv
