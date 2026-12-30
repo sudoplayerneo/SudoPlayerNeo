@@ -1,5 +1,8 @@
 # SudoPlayer Neo
 
+<img width="1004" height="244" alt="controls-preview" src="https://github.com/user-attachments/assets/9f28622c-1432-4f17-8fc4-031496451397" />
+
+
 **A modern Windows alternative to classic BS.Player — with automatic subtitle downloading across 67 languages, magnetic floating controls, and a high-performance `libmpv` playback engine.**
 
 Built with **.NET 11 (WPF)** and **libmpv** for 64-bit Windows 10 & 11, **SudoPlayer Neo** brings back the fast, clutter-free detached-deck experience of classic desktop players while adding modern hardware decoding, full UTF-8 subtitle reliability, and zero ads or bloatware.
